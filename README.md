@@ -75,25 +75,23 @@ The API uses HTTP requests and JSON responses to perform CRUD operations on appl
 
 ## Main features
 
-### User accounts
+| Feature | Description |
+| :--- | :--- |
+| User Management | User registration, authentication and access to personal music collections. |
+| Music Catalogue | Storage and retrieval of albums and songs from a relational database. |
+| Music Reviews | Management of user reviews associated with music records. |
+| REST API | Resource management through HTTP requests and JSON responses. |
+| Database Management | Relational models, ORM integration, migrations and CRUD operations. |
 
-User registration and authentication, providing access to personal music information.
+## Technical approach
 
-### Music collections
+The application follows a client-server architecture, separating the application logic from data storage.
 
-Storage, organisation and retrieval of albums and songs through the application.
-
-### Music reviews
-
-Management of music reviews using the REST API.
-
-### Database integration
-
-Connection between the Flask backend and the MySQL database, including database migrations and CRUD operations.
-
-### Client-server communication
-
-Exchange of information between client and server components through HTTP requests and JSON responses.
+- **Backend:** Flask handles incoming requests and application logic.
+- **Database:** MySQL stores user and music information through relational models.
+- **ORM:** SQLAlchemy connects Python objects with database records.
+- **Communication:** HTTP requests and JSON responses connect the client with the API.
+- **Migrations:** Flask-Migrate manages changes to the database schema.
 
 ---
 
